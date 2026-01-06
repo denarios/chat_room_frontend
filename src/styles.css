@@ -1,0 +1,16 @@
+.chat-box {
+  width: 400px;
+  margin: 40px auto;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial;
+}
+
+.messages {
+  height: 200px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+  padding: 8px;
+}
